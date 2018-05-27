@@ -10,6 +10,12 @@
 * https://gist.github.com/devkid/4b3bd50760504d1b93ea684cfd3ed895
 * https://github.com/paroj/xpad/issues/25
 
-## Drivers
-* https://github.com/LorenzoBianconi/mt76 (mac802.11 subsystem based, fork includes USB support)
-* https://github.com/Atamisk/Netgear-A6210/tree/for-4.15 (compiles on kernel4.16)
+## Drivers for the Chipset
+* https://github.com/LorenzoBianconi/mt76
+  * made for OpenWRT
+  * mac802.11 subsystem based
+  * fork includes USB support
+* https://github.com/Atamisk/Netgear-A6210/tree/for-4.15
+  * compiles on kernel4.16
+  * extremely unstable
+* https://github.com/ulli-kroll/mt7612u
