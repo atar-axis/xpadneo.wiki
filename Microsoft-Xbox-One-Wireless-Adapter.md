@@ -21,5 +21,5 @@
   * you have to create `/etc/Wireless` and copy the fw by hand
 * https://github.com/ulli-kroll/mt7612u
   * compiles on kernel4.16
-  * is crashing the networkmanager from time to time
+  * a bit more stable, but may crash the networkmanager
   * unusable interfaces
