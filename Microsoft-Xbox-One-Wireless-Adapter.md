@@ -18,6 +18,7 @@
 * https://github.com/Atamisk/Netgear-A6210/tree/for-4.15
   * compiles on kernel4.16
   * extremely unstable
+  * you have to create `/etc/Wireless` and copy the fw by hand
 * https://github.com/ulli-kroll/mt7612u
   * compiles on kernel4.16
   * is crashing the networkmanager from time to time
