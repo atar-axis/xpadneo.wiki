@@ -19,3 +19,6 @@
   * compiles on kernel4.16
   * extremely unstable
 * https://github.com/ulli-kroll/mt7612u
+  * compiles on kernel4.16
+  * is crashing the networkmanager from time to time
+  * unusable interfaces
