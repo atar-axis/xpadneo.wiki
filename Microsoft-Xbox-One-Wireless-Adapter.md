@@ -11,14 +11,14 @@
 * https://github.com/paroj/xpad/issues/25
 
 ## Drivers for the Chipset
+* https://github.com/Atamisk/Netgear-A6210/tree/for-4.15
+  * compiles on kernel4.16 (branch `for-4.15`)
+  * kind of unstable
+  * you have to create `/etc/Wireless/RT2870STA/` and copy the firmware (RT2870STA.dat) by hand, currently I am using the one which the windows driver is using
 * https://github.com/LorenzoBianconi/mt76
   * made for OpenWRT
   * mac802.11 subsystem based
   * fork includes USB support
-* https://github.com/Atamisk/Netgear-A6210/tree/for-4.15
-  * compiles on kernel4.16 (branch `for-4.15`)
-  * extremely unstable
-  * you have to create `/etc/Wireless` and copy the fw by hand
 * https://github.com/ulli-kroll/mt7612u
   * compiles on kernel4.16
   * a bit more stable, but may crash the networkmanager
