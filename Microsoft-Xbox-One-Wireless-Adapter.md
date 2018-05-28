@@ -16,7 +16,7 @@
   * mac802.11 subsystem based
   * fork includes USB support
 * https://github.com/Atamisk/Netgear-A6210/tree/for-4.15
-  * compiles on kernel4.16
+  * compiles on kernel4.16 (branch `for-4.15`)
   * extremely unstable
   * you have to create `/etc/Wireless` and copy the fw by hand
 * https://github.com/ulli-kroll/mt7612u
