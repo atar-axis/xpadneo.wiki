@@ -35,6 +35,19 @@
     * It seems like the wifi adapter is selecting a channel out of 1, 6, 11, 36, 40, 44, 48, 153, 157, 161 and 165. I observed beacons on 40, 48, 153, 157 and 161 yet.
     * _How do I know that?_ See above
 
+### Procedure
+
+#### Example 1 - Initiated by AP
+1. The **AP** (access point - wireless adapter) is sending `Dot11Beacon` at channel 161
+2. The **GP** (gamepad) is scanning channel 1, 6, 11, 36, 40, 44, 48, 153, 157 and 161 for those `Dot11Beacon` packages
+3. Once a `Dot11Beacon` is found, the GP is comparing the MAC of the `Dot11Beacon`s origin to '62:45:B4:xx:yy:zz'  
+  TODO: not sure yet if this is really a hardcoded value, maybe it's up to the pairing process - don't know yet
+3.1. If a fitting `Dot11Beacon` is found, the **GP** is sending out an `Dot11AssoReq`
+3.2. If it doesn't fit, it keeps scanning
+4. The AP is replying with an `Dot11AssoResp` packet
+5. A lot of `LLC / Raw` messages are exchanged - don't know why yet
+
+
 ### Encryption
 
 Once the connection is established, Data is sent via `RadioTap / 802.11 Data 8 7e:ed:80:ac:99:3e > 62:45:b4:fa:d3:a8 / Dot11QoS / Dot11WEP` packages. As you can see, the package has a 'Dot11WEP' layer in Scapy (the Data Protected Flag is set) - what means that the Data is encrypted. Unfortunately I am not sure yet if it is WEP, WPA or WPA2 - my guess is: WPA or above.
