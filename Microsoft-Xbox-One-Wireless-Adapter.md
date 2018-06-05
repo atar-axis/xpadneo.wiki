@@ -12,16 +12,16 @@
 
 ## Connection Establishment
 * The Gamepad is...
-  * actively scanning for available access points
-    * by sending out **probe requests** and waiting for **probe responses**
+  * **actively scanning** for available access points (wireless adapters)
+    * by sending out `probe requests` and waiting for `probe responses`
     * at least on channel 1, 6 and 11 (2.4 GHz)
 
-  * passively scanning for available access points
-    * by searching for **beacon frames** and reacting with **association requests** 
-    * **association requests** are only sent if the AP was paired before
+  * **passively scanning** for available access points (wireless adapters)
+    * by searching for `beacon frames` and reacting with `association requests `
+    * `association requests` are only sent if the AP was paired before
     * at least on channel 1, 6, 11 (2.4 GHz) and 36, 40, 44, 48, 161, 165 (5 GHz)
 
-  * scanning for **beacon frames** and reacting with **raw management 7**(?) packages
+  * scanning for `beacon frames` and reacting with `raw management 7`(?) packages
     * only in pairing mode
     * at least on channel 1, 11, (2.4 GHz) 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
 
