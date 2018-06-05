@@ -19,7 +19,7 @@
   * passively scanning for available access points
     * by searching for **beacon frames** and reacting with **association requests** 
     * **association requests** are only sent if the AP was paired before
-    * at least on channel 1, 6, 11 (2.4 GHz) and 44, 161, 165 (5 GHz)
+    * at least on channel 1, 6, 11 (2.4 GHz) and 36, 40, 44, 48, 161, 165 (5 GHz)
 
   * scanning for **beacon frames** and reacting with **raw management 7**(?) packages
     * only in pairing mode
