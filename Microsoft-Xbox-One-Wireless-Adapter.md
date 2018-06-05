@@ -12,8 +12,13 @@
 
 ## Connection Establishment
 * The Gamepad is...
-  * sending out **probe requests** on channel 1, 6 and 11 (2.4 GHz)
-  * reacting with **association requests** to (fitting) **beacon frames** on channel 1, 2, 6 (2.4 GHz) and 44 (5 GHz)
+  * sending out **probe requests** for active scanning
+    * on channel 1, 6 and 11 (2.4 GHz)
+  * scanning for **beacon frames** and reacting with **association requests**
+    * at least on channel 1, 2, 6 (2.4 GHz) and 44, 165 (5 GHz)
+  * scanning for **beacon frames** and reacting with **raw management 7**(?) packages
+    * at least on channel 1, 11, (2.4 GHz) 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
+
 * The WiFi Adapter is...
   * sending out **beacon frames** to tell the Gamepad on which channel (157 or 161 in my case) it is
 
