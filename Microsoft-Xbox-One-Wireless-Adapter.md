@@ -12,9 +12,9 @@
 
 ## Connection Establishment
 * The Gamepad is...
-  * sending out **probe requests** for active scanning
+  * sending out **probe requests** (active network scanning)
     * on channel 1, 6 and 11 (2.4 GHz)
-  * scanning for **beacon frames** and reacting with **association requests**
+  * scanning for **beacon frames** and reacting with **association requests** (passive network scanning)
     * at least on channel 1, 2, 6 (2.4 GHz) and 44, 165 (5 GHz)
   * scanning for **beacon frames** and reacting with **raw management 7**(?) packages
     * at least on channel 1, 11, (2.4 GHz) 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
