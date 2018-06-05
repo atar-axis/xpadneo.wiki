@@ -16,18 +16,22 @@
   * **actively scanning** for available access points (wireless adapters)
     * by sending out `probe requests` and waiting for `probe responses`
     * at least on channel 1, 6 and 11 (2.4 GHz)
+    * _How do I know that?_ Monitored every WiFi channel for some seconds and looked for the Gamepad MAC
 
   * **passively scanning** for available access points (wireless adapters)
     * by searching for `beacon frames` and reacting with `association requests` if the gamepad was paired to thi AP before
     * at least on channel 1, 6, 11 (2.4 GHz) beside 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
+    * _How do I know that?_ Sent out fake beacons (the one from the original Adapter) using any monitor-mode capable WiFi adapter and monitored the channel
 
   * scanning for `beacon frames` and reacting with `raw management 7`(?) packages
     * only in **pairing** mode
     * at least on channel 1, 6, 11 (2.4 GHz) beside 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
+    * _How do I know that?_ See above
 
 * The WiFi Adapter is...
   * sending out **beacon frames** to tell the Gamepad on which channel it is
     * It seems like the wifi adapter is selecting a channel out of 1, 6, 11, 36, 40, 44, 48, 153, 157, 161 and 165. I observed beacons on 40, 48, 153, 157 and 161 yet.
+    * _How do I know that?_ See above
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
