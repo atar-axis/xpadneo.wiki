@@ -27,7 +27,7 @@
 
 * The WiFi Adapter is...
   * sending out **beacon frames** to tell the Gamepad on which channel it is
-    * It seems like the wifi adapter is selecting a channel out of 1, 6, 11, 36, 40, 44, 48, 153, 157, 161 and 165. But I only observed beacons on 40, 153, 157 and 161 yet.
+    * It seems like the wifi adapter is selecting a channel out of 1, 6, 11, 36, 40, 44, 48, 153, 157, 161 and 165. I observed beacons on 40, 48, 153, 157 and 161 yet.
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
