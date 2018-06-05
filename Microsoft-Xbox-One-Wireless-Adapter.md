@@ -23,7 +23,8 @@
     * at least on channel 1, 11, (2.4 GHz) 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
 
 * The WiFi Adapter is...
-  * sending out **beacon frames** to tell the Gamepad on which channel (157 or 161 in my case) it is
+  * sending out **beacon frames** to tell the Gamepad on which channel it is
+    * channel 157 or 161 (as I observed)
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
