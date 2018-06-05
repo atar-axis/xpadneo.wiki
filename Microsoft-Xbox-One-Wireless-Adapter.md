@@ -17,10 +17,12 @@
     * at least on channel 1, 6 and 11 (2.4 GHz)
 
   * passively scanning for available access points
-    * by searching for **beacon frames** and reacting with **association requests** (if the AP fits)
-    * at least on channel 1, 2, 6 (2.4 GHz) and 44, 161, 165 (5 GHz)
+    * by searching for **beacon frames** and reacting with **association requests** 
+    * **association requests** are only sent if the AP was paired before
+    * at least on channel 1, 6, 11 (2.4 GHz) and 44, 161, 165 (5 GHz)
 
   * scanning for **beacon frames** and reacting with **raw management 7**(?) packages
+    * only in pairing mode
     * at least on channel 1, 11, (2.4 GHz) 36, 40, 44, 48, 153, 157, 161 and 165 (5 GHz)
 
 * The WiFi Adapter is...
