@@ -13,7 +13,9 @@
 ## Connection Establishment
 * The Gamepad is...
   * sending out **probe requests** on channel 1, 6 and 11 (2.4 GHz)
-  * reacting with **association requests** to (fitting) **beacon frames** on channel 1, 2, 6 (2.4 GHz) and 44 (5 GHz) 
+  * reacting with **association requests** to (fitting) **beacon frames** on channel 1, 2, 6 (2.4 GHz) and 44 (5 GHz)
+* The WiFi Adapter is...
+  * sending out **beacon frames** to tell the the Gamepad on which channel it is
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
