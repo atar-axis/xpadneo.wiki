@@ -11,6 +11,8 @@
 * https://github.com/paroj/xpad/issues/25
 
 ## Connection Establishment
+
+### Actors
 * The Gamepad is...
 
   * **actively scanning** for available access points (wireless adapters)
@@ -32,6 +34,15 @@
   * sending out **beacon frames** to tell the Gamepad on which channel it is
     * It seems like the wifi adapter is selecting a channel out of 1, 6, 11, 36, 40, 44, 48, 153, 157, 161 and 165. I observed beacons on 40, 48, 153, 157 and 161 yet.
     * _How do I know that?_ See above
+
+### Encryption
+
+Once the connection is established, Data is sent via `RadioTap / 802.11 Data 8 7e:ed:80:ac:99:3e > 62:45:b4:fa:d3:a8 / Dot11QoS / Dot11WEP` packages. As you can see, the package has a 'Dot11WEP' layer in Scapy (the Data Protected Flag is set) - what means that the Data is encrypted. Unfortunately we don't know yet if it is WEP, WPA or WPA2.
+
+Hence, the next step is to
+* try to decrypt the packages (if WEP)
+* or: try to build up a connection *without* encryption using our fake access point script
+
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
