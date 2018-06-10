@@ -52,6 +52,9 @@
 
 Once the connection is established, Data is sent via `RadioTap / 802.11 Data 8 7e:ed:80:ac:99:3e > 62:45:b4:fa:d3:a8 / Dot11QoS / Dot11WEP` packages. As you can see, the package has a 'Dot11WEP' layer in Scapy (the Data Protected Flag is set) - what means that the Data is encrypted. Unfortunately I am not sure yet if it is WEP, WPA or WPA2 - my guess is: WPA or above.
 
+The gamepad and the dongle do exchange around 90 LLC packets before the first encrypted message is sent.
+
+
 **Questions**:
 * Can we decrypt the packages? (i.e. is it WEP?)
 * Can we build up a connection *without* encryption (using our fake access point script)?
