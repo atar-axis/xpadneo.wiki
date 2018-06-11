@@ -45,15 +45,18 @@
 3.1. If a fitting `Dot11Beacon` is found, the **GP** is sending out an `Dot11AssoReq`
 3.2. If it doesn't fit, it keeps scanning
 4. The AP is replying with an `Dot11AssoResp` packet
-5. A lot of `LLC / Raw` messages are exchanged - don't know why yet
+5. A lot of `(pseudo) LLC / Raw` messages of yet unknown purpose are exchanged
 
 
 ### Encryption
 
-Once the connection is established, Data is sent via `RadioTap / 802.11 Data 8 7e:ed:80:ac:99:3e > 62:45:b4:fa:d3:a8 / Dot11QoS / Dot11WEP` packages. As you can see, the package has a 'Dot11WEP' layer in Scapy (the Data Protected Flag is set) - what means that the Data is encrypted. Unfortunately I am not sure yet if it is WEP, WPA or WPA2 - my guess is: WPA or above.
+Once the connection is established, Data is sent via `RadioTap / 802.11 Data 8 7e:ed:80:ac:99:3e > 62:45:b4:fa:d3:a8 / Dot11QoS / Dot11WEP` packages. As you can see, the package has a 'Dot11WEP' layer in Scapy , which means nothing more but that the Data Protected Flag is set - hence the Data is encrypted!
 
-The gamepad and the dongle do exchange around 90 LLC packets before the first encrypted message is sent.
+Sometimes tools/frameworks like Scapy and Wireshark are wrong, but you will see that it is definitely somehow obfuscated if you press a button twice (the data sent is totally different).
 
+Scapy tells us that the encryption is WEP, on the other hand, Wireshark thinks it is WPA (CCMP fields) and airodump shows both (WEP for Cipher and WPA for Encryption).
+
+So, what kind of encryption is it and how is the key exchanged?
 
 **Questions**:
 * Can we decrypt the packages? (i.e. is it WEP?)
