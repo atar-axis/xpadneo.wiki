@@ -1,7 +1,5 @@
-#####################
-### RT2870STA.dat ###
-#####################
-
+# RT2870STA.dat
+```
 201509162123____F
 x F 
 x@s@	
@@ -152,12 +150,11 @@ P=4)A
 :z)	
 `l"	
 G  	
+```
 
+# mt7612US.sys
 
-####################
-### mt7612US.sys ###
-####################
-
+```
 !This program cannot be run in DOS mode.
 Rich
 .text
@@ -5086,12 +5083,10 @@ Microsoft Time-Stamp PCA 2010
 }%w)Y
 0&+T/=
 Jhf!j
+```
 
-
-###################
-### xboxgip.sys ###
-###################
-
+# xboxgip.sys
+```
 !This program cannot be run in DOS mode.
 Richu
 .text
@@ -8955,3 +8950,4 @@ L$8H3
 \$@I
 A_A^A]_^
 \$0H
+```
