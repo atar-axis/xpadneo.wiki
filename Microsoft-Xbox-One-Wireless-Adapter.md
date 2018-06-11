@@ -63,6 +63,8 @@ So, what kind of encryption is it and how is the key exchanged?
 * Can we build up a connection *without* encryption (using our fake access point script)?
 * What are those LLC RAW packages are for? WPS?
 * How is the secure connection set up? Is it WPS PushButton? Something vendor-specific?
+* If the connection is strongly protected (e.g. by WPA2):
+  * Is is maybe possible to extract the Key (if static) from the firmware / Windows drivers?
 
 ## Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
@@ -77,7 +79,3 @@ So, what kind of encryption is it and how is the key exchanged?
   * compiles on kernel4.16
   * a bit more stable, but may crash the networkmanager
   * unusable interfaces
-
-## AP SetUp
-
-https://wiki.archlinux.org/index.php/software_access_point
