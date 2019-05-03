@@ -82,3 +82,10 @@ So, what kind of encryption is it and how is the key exchanged?
 
 **Update**
 Support for this chipset got added to the linux kernel, if you plug the dongle in it is recognized out of the box by the `mt76x2u` driver. Unfortunaltely there is no way to update/change the FW so far integrated - but that's necessary since the dongle has more functionality than just the chipset (pairing buton, LED). Next step would therefore be to modify the driver in such a way that it uploads the FW which is also uploaded by Windows.
+
+
+## Firmware
+
+Windows transfers the firmware `FW_ACC_00U.bin` which is located in `C:\Windows\system32\DRIVERS\`,
+which is exactly the same as the `RT2870STA.dat`, the one which is sent by the original [Mediatek driver](https://www.mediatek.com/products/broadbandWifi/mt7612u).
+
