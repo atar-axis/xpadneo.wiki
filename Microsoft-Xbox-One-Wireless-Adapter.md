@@ -1,18 +1,20 @@
 # Microsoft Xbox One Wireless Adapter
 
+## Version 1 (the big bulky one)
+
 * **Model**: 1713
 * **VendorID**: 045E
 * **ProductID**: 02E6 
 * **Chipset**: Mediatek MT7612U(S), according to the Windows Driver
 * **Frequency**: 2.4 / 5 GHz
 
-## Reversed Protocol Internals
+### Reversed Protocol Internals
 * https://gist.github.com/devkid/4b3bd50760504d1b93ea684cfd3ed895
 * https://github.com/paroj/xpad/issues/25
 
-## Connection Establishment
+### Connection Establishment
 
-### Actors
+#### Actors
 * The Gamepad is...
 
   * **actively scanning** for available access points (wireless adapters)
@@ -66,7 +68,7 @@ So, what kind of encryption is it and how is the key exchanged?
 * If the connection is strongly protected (e.g. by WPA2):
   * Is is maybe possible to extract the Key (if static) from the firmware / Windows drivers?
 
-## Drivers for the Chipset
+### Drivers for the Chipset
 * **https://github.com/Atamisk/Netgear-A6210/tree/for-4.15**
   * compiles on kernel4.16 (branch `for-4.15`)
   * kind of unstable
@@ -84,8 +86,14 @@ So, what kind of encryption is it and how is the key exchanged?
 Support for this chipset got added to the linux kernel, if you plug the dongle in it is recognized out of the box by the `mt76x2u` driver. Unfortunaltely there is no way to update/change the FW so far integrated - but that's necessary since the dongle has more functionality than just the chipset (pairing buton, LED). Next step would therefore be to modify the driver in such a way that it uploads the FW which is also uploaded by Windows.
 
 
-## Firmware
+### Firmware
 
 Windows transfers the firmware `FW_ACC_00U.bin` which is located in `C:\Windows\system32\DRIVERS\`,
 which is exactly the same as the `RT2870STA.dat`, the one which is sent by the original [Mediatek driver](https://www.mediatek.com/products/broadbandWifi/mt7612u).
+
+
+## Version 2 (the handy one)
+
+???
+
 
