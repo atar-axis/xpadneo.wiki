@@ -5,7 +5,7 @@
 * **Model**: 1713
 * **VendorID**: 045E
 * **ProductID**: 02E6 
-* **Chipset**: Mediatek MT7612U(S), according to the Windows Driver
+* **Chipset**: Mediatek MT7612U(S), according to the Windows Driver. Other name: Ralink RT2870.
 * **Frequency**: 2.4 / 5 GHz
 
 ### Reversed Protocol Internals
