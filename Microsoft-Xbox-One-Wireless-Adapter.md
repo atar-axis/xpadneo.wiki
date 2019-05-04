@@ -87,8 +87,8 @@ Support for this chipset got added to the linux kernel, if you plug the dongle i
 
 ### Firmware
 
-Windows transfers the firmware `FW_ACC_00U.bin` which is located in `C:\Windows\system32\DRIVERS\`,
-which is exactly the same as the `RT2870STA.dat`, the one which is sent by the original [Mediatek driver](https://www.mediatek.com/products/broadbandWifi/mt7612u).
+Windows holds the firmware `FW_ACC_00U.bin` which is located in `C:\Windows\system32\DRIVERS\`,
+which is exactly the same as the `RT2870STA.dat`. Currently I am not sure if it IS really sent to the Dongle, it doesn't look like. But IT is the same which is hold by the original [Mediatek/Ralink driver](https://www.mediatek.com/products/broadbandWifi/mt7612u).
 
 
 ## Version 2 (the handy one)
